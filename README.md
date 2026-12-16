@@ -45,7 +45,7 @@ If you use **YOLOv8-eRFD-AP** in your research, please cite it:
   pages={135336-135358},
   keywords={Meteorology;Inspection;YOLO;Autonomous aerial vehicles;Computational modeling;Accuracy;Training;Real-time systems;Drones;Artificial intelligence;Automatic optical inspection;adaptation models;anomaly detection;object detection;deep learning;computer vision},
   doi={10.1109/ACCESS.2025.3593201}}
-
+```
 
 ### License
 This project is licensed under the **GNU Affero General Public License v3.0 (AGPL-3.0)**. Please refer to the `LICENSE.md` file for detailed information.
