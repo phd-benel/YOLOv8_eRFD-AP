@@ -25,10 +25,10 @@ However, object detection models trained under favorable weather conditions ofte
 
 The proposed model introduces an enhanced version of the Robust Feature Downsampling (RFD) mechanism, incorporating:
 
-- **Robust Feature Downsampling (RFD):** Improved feature extraction and spatial information preservation.
-- **Convolutional Block Attention Module (CBAM):** Enhanced feature discrimination through attention mechanisms.
-- **Normalization Perturbation (NP):** Improved robustness and generalization across different weather domains.
-
+- **Robust Feature Downsampling (RFD):** Improved feature extraction and spatial information preservation. [Official GitHub Repository](https://github.com/AeroVILab-AHU/RFD)
+- **Convolutional Block Attention Module (CBAM):** Enhanced feature discrimination through channel and spatial attention mechanisms. [Official GitHub Repository](https://github.com/Jongchan/attention-module) | [Original Paper](https://arxiv.org/abs/1807.06521)
+- **Normalization Perturbation (NP):** Improved robustness and generalization across different weather domains by perturbing feature-channel statistics. [Original Paper](https://arxiv.org/abs/2211.04393)
+  
 The model is trained using clear-weather images and evaluated under different meteorological conditions to assess its ability to generalize to unseen or challenging environments.
 
 ## 2. Key Contributions
