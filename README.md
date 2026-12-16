@@ -125,11 +125,6 @@ The following visualizations illustrate the detection behavior of YOLOv8-eRFD-AP
 
 If you use YOLOv8-eRFD-AP in your research, please cite the following IEEE Access publication:
 
-Benelmostafa, B.-E., Aitelhaj, R., & Medromi, H. (2025). YOLOv8-eRFD-AP: A Novel Domain Generalization Model for UAV-Based Insulator Inspection Under Adverse Weather Conditions. *IEEE Access*, **13**, 135336–135358.
-
-**DOI:** https://doi.org/10.1109/ACCESS.2025.3593201
-
-### BibTeX
 
 ```bibtex
 @ARTICLE{11097281,
@@ -146,8 +141,6 @@ Benelmostafa, B.-E., Aitelhaj, R., & Medromi, H. (2025). YOLOv8-eRFD-AP: A Novel
 ## 9. Acknowledgments
 
 We acknowledge the **Ultralytics YOLO community** for providing the YOLOv8 framework and development resources that supported this research.
-
-We also thank the researchers and contributors who made publicly available insulator datasets possible, enabling further research into automated power line inspection and robust computer vision.
 
 ## 10. License
 
