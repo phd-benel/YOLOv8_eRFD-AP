@@ -32,8 +32,19 @@ Please, run this Colab notebook to replicate the results obtained : https://cola
 
 ### Citation
 
-B. -E. Benelmostafa, R. Aitelhaj and H. Medromi, "YOLOv8-eRFD-AP: A Novel Domain Generalization Model for UAV-Based Insulator Inspection Under Adverse Weather Conditions," in IEEE Access, vol. 13, pp. 135336-135358, 2025, doi: 10.1109/ACCESS.2025.3593201.
-keywords: {Meteorology;Inspection;YOLO;Autonomous aerial vehicles;Computational modeling;Accuracy;Training;Real-time systems;Drones;Artificial intelligence;Automatic optical inspection;adaptation models;anomaly detection;object detection;deep learning;computer vision},
+If you use **YOLOv8-eRFD-AP** in your research, please cite it:
+
+```bibtex
+@ARTICLE{11097281,
+  author={Benelmostafa, Badr-Eddine and Aitelhaj, Rita and Medromi, Hicham},
+  journal={IEEE Access}, 
+  title={YOLOv8-eRFD-AP: A Novel Domain Generalization Model for UAV-Based Insulator Inspection Under Adverse Weather Conditions}, 
+  year={2025},
+  volume={13},
+  number={},
+  pages={135336-135358},
+  keywords={Meteorology;Inspection;YOLO;Autonomous aerial vehicles;Computational modeling;Accuracy;Training;Real-time systems;Drones;Artificial intelligence;Automatic optical inspection;adaptation models;anomaly detection;object detection;deep learning;computer vision},
+  doi={10.1109/ACCESS.2025.3593201}}
 
 
 ### License
